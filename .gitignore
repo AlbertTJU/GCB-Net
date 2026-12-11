@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Training outputs and checkpoints
+output/
+weights/
+results/
+*.pt
+*.pth
+*.ckpt
+
+# Datasets
+data/
+*.lst
+
+# Logs
+*.log
+
+# IDE
+.idea/
+.vscode/
+
+# System
+.DS_Store
